@@ -1,0 +1,67 @@
+name: flutter_amazon_clone_bloc
+description: "An Amazon Clone app built with Flutter and BLoC."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^8.1.3
+  bloc: ^8.1.2
+  hydrated_bloc: ^9.1.2
+  path_provider: ^2.1.1
+  flutter_dotenv: ^5.1.0
+  equatable: ^2.0.5
+  http: ^1.1.0
+  cloudinary_public: any
+  file_picker: ^8.1.7
+  go_router: ^12.1.3
+  shared_preferences: ^2.2.2
+  syncfusion_flutter_charts: any
+  pay: ^2.0.0
+  intl: any
+  flutter_rating_bar: ^4.0.1
+  cached_network_image: ^3.3.0
+  carousel_slider: ^5.0.0
+  font_awesome_flutter: ^11.0.0
+  dotted_border: ^2.1.0
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - config.env
+    - assets/
+    - assets/images/
+    - assets/images/bottom_nav_bar/
+    - assets/images/bottom_offers/
+    - assets/images/cart_screen_icons/
+    - assets/images/category_images/
+    - assets/images/product_quality_icons/
+
+  fonts:
+    - family: AmazonEmber
+      fonts:
+        - asset: assets/fonts/amazon_ember/AmazonEmber_Rg.ttf
+        - asset: assets/fonts/amazon_ember/AmazonEmber_Bd.ttf
+          weight: 700
+        - asset: assets/fonts/amazon_ember/AmazonEmber_Lt.ttf
+          weight: 300
+        - asset: assets/fonts/amazon_ember/AmazonEmber_Medium.ttf
+          weight: 500
+        - asset: assets/fonts/amazon_ember/AmazonEmber_Th.ttf
+          weight: 100
+        - asset: assets/fonts/amazon_ember/AmazonEmber_He.ttf
+          weight: 900
